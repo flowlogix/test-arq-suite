@@ -13,7 +13,7 @@
     <parent>
         <groupId>com.flowlogix</groupId>
         <artifactId>payara-pom</artifactId>
-        <version>157</version>
+        <version>159</version>
     </parent>
 
     <properties>
